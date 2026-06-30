@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5h0011/CK-KZ-jye/v1
+canonical_location: https://kanripo.org/bkk/KR5h0011/CK-KZ-jye/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上三元賜福赦罪解厄消災延生保命妙經
+  date: '2015-08-29 03:02:39.291351'
+  source:
+    repository: kanripo
+    path: KR5h0011
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: CK-KZ-jye
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5h0011_000-CK-KZ-jye.yaml, hash: 'sha256:c8ff5b75c731d40a270a661fac91ea38b60122ba6623581646e4186d3a910181'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5h0011_000-CK-KZ-jye.markers.yaml, hash: 'sha256:f01d72ea9651c87379c5c5969bf98a9087867d474df837bd184b29c86d33da79'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5h0011_CK-KZ_01p021a
+    span:
+    - body
+    - 0
+    - 1082
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:d636f5dd4fd77bf327b5a3a4c05a3a9a457c276c22d971b8d027d9e19dd50eb2
