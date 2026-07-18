@@ -747,6 +747,7 @@ markers:
   - {type: punctuation, offset: 1460, content: (, id: KR5h0011_krp_000-bkkpn1}
   - {type: variant, offset: 1460, length: 1, content: 鴈, CK-KZ: 𩖁雁}
   - {type: variant, offset: 1460, length: 1, content: 鴈, CK-KZ-jye: 𩖁雁}
+  - {type: voice, offset: 1460, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 1461, content: /, id: KR5h0011_krp_000-bkkpn2}
   - {type: punctuation, offset: 1462, content: ), id: KR5h0011_krp_000-bkkpn3}
   - {type: 'kr:non-cjk', offset: 1462, content: □, id: KR5h0011_krp_000-bkkkrnonc2}
@@ -756,9 +757,11 @@ markers:
   - {type: punctuation, offset: 1463, content: /, id: KR5h0011_krp_000-bkkpn5}
   - {type: punctuation, offset: 1464, content: ), id: KR5h0011_krp_000-bkkpn6}
   - {type: punctuation, offset: 1465, content: (, id: KR5h0011_krp_000-bkkpn7}
+  - {type: voice, offset: 1465, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 1466, content: /, id: KR5h0011_krp_000-bkkpn8}
   - {type: punctuation, offset: 1467, content: ), id: KR5h0011_krp_000-bkkpn9}
   - {type: punctuation, offset: 1468, content: (, id: KR5h0011_krp_000-bkkpn10}
+  - {type: voice, offset: 1468, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 1469, content: /, id: KR5h0011_krp_000-bkkpn11}
   - {type: punctuation, offset: 1470, content: ), id: KR5h0011_krp_000-bkkpn12}
   - {type: 'kr:newline', offset: 1476, content: '
@@ -830,11 +833,13 @@ markers:
   - {type: punctuation, offset: 1605, content: (, id: KR5h0011_krp_000-bkkpn13}
   - {type: variant, offset: 1605, length: 1, content: 音, CK-KZ: ''}
   - {type: variant, offset: 1605, length: 1, content: 音, CK-KZ-jye: ''}
+  - {type: voice, offset: 1605, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 1606, content: /, id: KR5h0011_krp_000-bkkpn14}
   - {type: punctuation, offset: 1607, content: ), id: KR5h0011_krp_000-bkkpn15}
   - {type: punctuation, offset: 1608, content: (, id: KR5h0011_krp_000-bkkpn16}
   - {type: variant, offset: 1608, length: 1, content: 音, CK-KZ: ''}
   - {type: variant, offset: 1608, length: 1, content: 音, CK-KZ-jye: ''}
+  - {type: voice, offset: 1608, length: 2, name: note, id: n5}
   - {type: punctuation, offset: 1609, content: /, id: KR5h0011_krp_000-bkkpn17}
   - {type: punctuation, offset: 1610, content: ), id: KR5h0011_krp_000-bkkpn18}
   - {type: 'kr:newline', offset: 1624, content: '
@@ -1416,4 +1421,4 @@ markers:
   - {type: page-break, offset: 2626, content: '', id: KR5h0011_CK-KZ_01p027b, image: JY264/CK-KZ_JY264_01p027b.png}
   - {type: variant, offset: 2626, length: 0, content: '', CK-KZ-jye: 太上元始天尊說三官寶號爾時元始天尊在大羅天上八景宫中與諸天神王日月星宿上聖高尊無極聖眾說無上至眞妙法有一眞人名曰赤腳大仙越班而出擎拳長跪上白天尊曰下界人民或有水火刀兵疾病生產鬼魅精邪天羅地網一切厄難何由救免天尊言得道神仙皆從三官保舉下方生人但持三官寳號能除厄難悉皆消滅吾今授汝下世留傳人間看誦者得福無量消一切厄卽說寶號曰北極玄穹紫微帝庭泰山岱嶽水國淸泠綱維三界統御萬靈三元校籍善惡修分齊戒禮誦無願不成消災釋罪降福延生至眞妙道功德無邊大悲大願大聖大慈上元一品賜福天官紫微大帝中元二品赦罪地官淸虛大帝下元三品解厄水官洞陰大帝三元主宰三百六十應感天尊女靑眞人考較曹官爾時赤腳大仙與諸天神王眞仙大眾聞說寶號皆大歡喜作禮而退信受奉行太上元始天尊說三官寶號終三官總誥志心皈命禮唯三聖人乃一太極普受浩劫家之命鼎膺無量品之襃紫微淸虛洞陰總領功過賜福赦罪解厄溥濟存亡道冠諸天恩覃三界大悲大願大聖大慈三元三品三官大帝三宫九府應感天尊一願風調雨順二願五穀豐登三願皇王萬𡻕四願國土淸平五願民安物阜六願福夀康甯七願災消禍散八願水火無侵九願聰明智慧十願學道成眞十一願諸神擁護十二願亡者超昇一切飛禽走獸一切螻蟻蛇蟲一切𡨚家債主一切男女孤魂四生六道一切含靈聞經聽法早得超生聞經聽法早得超生聞經聽法早得超生經讚三官大帝延夀眞仙乘鸞跨鶴赴經筵賜福赦罪愆赤腳大仙降福在人間赤腳大仙降福在人間願滅三障諸煩惱願得智慧心明了普願罪障悉消除世世常行無上道四恩三有均利益十洲三島任逍遙回向四府眾龍神禮謝道經師三寶懴悔圓滿福無邊風調雨順民安樂願以此功德普及於一切誦經保平安消災增福夀此間土地神之最靈升天達地出幽入冥爲吾關奏不得留停有功之日名書上淸向來誦經功德上奉高眞下保平安賜福消災同頼善功證無上道一切信禮志心稱念三元赦罪天尊不可思議功德志心皈命禮無上道寶當願眾生常侍天尊永脫輪迴眾等志心皈命禮無上經寶當願眾生生生世世得聞正法眾等志心皈命禮無上師寶當願眾生學最上乘不落邪見太上三元賜福赦罪解厄消災延生保命妙經終}
   back: []
-hash: sha256:29ab673692bc19366b2844071a66a8b12a39701d8c273443b8a7f285ff9911f1
+hash: sha256:c960fd04added6c4759970dc71c2d261d1f78a5fe722c8996b7e8bea0ddf22ba
